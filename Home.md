@@ -55,4 +55,5 @@ Abaixo se encontra as imagens da interface final da aplicação.
 ### Desenvolvido utilizando:
 [![N|Solid](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn2.iconfinder.com%2Fdata%2Ficons%2Fnodejs-1%2F128%2Fnodejs-128.png&f=1&nofb=1)](https://reactjs.org) [![N|Solid](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fvideo-react.js.org%2Fassets%2Flogo.png&f=1&nofb=1)](https://nodesource.com)
 
+Feito com muito amor e café!
  
